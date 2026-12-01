@@ -18,7 +18,7 @@ app.add_middleware(
 mcp_server = add_mcp_server(
     app,                    # Your FastAPI app
     mount_path="/mcp",      # Where to mount the MCP server
-    name="My API MCP",      # Name for the MCP server
+    name="My API MCP.",      # Name for the MCP server
 )
 
 @mcp_server.tool()
